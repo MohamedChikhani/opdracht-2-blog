@@ -1,0 +1,19 @@
+OPDRACHT 2 - BLOG
+
+Bestanden:
+- blog.html: overzicht met drie blogkaarten
+- blog-feedback.html: uitgewerkte reflectieblog
+- style.css: vormgeving voor desktop en mobiel
+- script.js: berekent de leestijd automatisch
+- images/: eenvoudige SVG-afbeeldingen als tijdelijke visuals
+
+Blogtekst: ongeveer 500 woorden (zonder koppen).
+Open blog.html in je browser om de overzichtspagina te bekijken.
+
+BELANGRIJK VOOR INLEVEREN:
+1. Vervang de voorbeeldnaam en links in de navigatie door de echte pagina's van jouw portfolio.
+2. Zet de Blog-link in de navigatie van ALLE bestaande portfolio-pagina's.
+3. Pas de reflectietekst aan op de feedback die jij echt hebt gekregen.
+4. Maak en bespreek de vier wireframes; de SVG-afbeeldingen zijn geen wireframes.
+5. Maak zelf de drie gevraagde screenshots.
+6. Maak de Git-branch opdracht-2-blog en commit/push je bestanden.
